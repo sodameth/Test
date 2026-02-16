@@ -5,7 +5,8 @@ This file provides guidance for AI assistants working with this repository.
 ## Repository Overview
 
 - **Repository**: sodameth/Test
-- **Status**: New / empty repository — no established codebase yet
+- **Status**: React Native (Expo) project with TypeScript
+- **Framework**: Expo SDK with React Navigation
 
 ## Development Workflow
 
@@ -30,6 +31,25 @@ This file provides guidance for AI assistants working with this repository.
 - Update this file as the project evolves: add build commands, test commands, linting rules, project structure, and coding conventions once they are established
 - When adding a new technology or framework, document the relevant commands and patterns here
 
+## Project Structure
+
+```
+src/
+  navigation/
+    types.ts          # Navigation type definitions
+    HomeStack.tsx     # Home stack navigator (Home → Details)
+    RootNavigator.tsx # Bottom tab navigator (Home, Settings)
+  screens/
+    HomeScreen.tsx
+    DetailsScreen.tsx
+    SettingsScreen.tsx
+App.tsx               # Entry point with NavigationContainer
+```
+
 ## Commands
 
-_No build, test, or lint commands have been configured yet. Update this section as tooling is added._
+- `npm start` — Start the Expo development server
+- `npm run android` — Run on Android emulator/device
+- `npm run ios` — Run on iOS simulator (macOS only)
+- `npm run web` — Run in web browser
+- `npx tsc --noEmit` — Run TypeScript type checking
